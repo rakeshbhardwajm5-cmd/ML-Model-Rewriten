@@ -53,6 +53,18 @@ Evaluation Metrics
 Project Notebook
 The complete model training and evaluation process is available in the Google Colab notebook.
 
+This project is intended for educational and research use.
+Datasets Used
+
+This project uses two datasets for data analysis, preprocessing, and machine learning model training:
+
+1. cervical-cancer.csv – Cervical cancer dataset containing patient-related information and biopsy results.
+2. risk_factors_cervical_cancer.csv – Cervical cancer risk factor dataset containing clinical and behavioral information used for risk prediction.
+
+Both datasets are included in the project repository and can be referred to for understanding the data preprocessing, feature selection, model training, and evaluation process.
+
+Dataset Source: UCI Machine Learning Repository – Cervical Cancer Risk Factors.
+
 Disclaimer
 This project is developed for educational and research purposes. It is a preliminary machine learning risk prediction prototype and is not a clinically validated diagnostic system. Predictions must not replace medical examination, screening, or biopsy-based diagnosis.
 
@@ -62,5 +74,3 @@ Group members
 Vedika H J 
 Spoorthi N
 Electronics and Communication Engineering Students
-
-This project is intended for educational and research use.
